@@ -128149,5 +128149,35 @@
     ],
     "shortest_word": "loud",
     "longest_word": "polyunsaturated"
+  },
+  "2026-11-30": {
+    "date": "2026-11-30",
+    "plate": "avm",
+    "solutions": [
+      "caveman",
+      "activism",
+      "pavement",
+      "waveform",
+      "advisement",
+      "relativism",
+      "achievement",
+      "advancement",
+      "bereavement",
+      "advertisement"
+    ],
+    "common_solutions": [
+      "caveman",
+      "activism",
+      "pavement",
+      "waveform",
+      "advisement",
+      "relativism",
+      "achievement",
+      "advancement",
+      "bereavement",
+      "advertisement"
+    ],
+    "shortest_word": "caveman",
+    "longest_word": "advertisement"
   }
 }
