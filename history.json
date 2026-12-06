@@ -129755,5 +129755,41 @@
     ],
     "shortest_word": "fonda",
     "longest_word": "confidentiality"
+  },
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "plate": "lsz",
+    "solutions": [
+      "liszt",
+      "lifesize",
+      "lysozyme",
+      "lespedeza",
+      "belshazzar",
+      "clausewitz",
+      "elasticized",
+      "plasticizer",
+      "lansoprazole",
+      "philosophize",
+      "plasticizers",
+      "sulfisoxazole",
+      "philosophizing"
+    ],
+    "common_solutions": [
+      "liszt",
+      "lifesize",
+      "lysozyme",
+      "lespedeza",
+      "belshazzar",
+      "clausewitz",
+      "elasticized",
+      "plasticizer",
+      "lansoprazole",
+      "philosophize",
+      "plasticizers",
+      "sulfisoxazole",
+      "philosophizing"
+    ],
+    "shortest_word": "liszt",
+    "longest_word": "philosophizing"
   }
 }
