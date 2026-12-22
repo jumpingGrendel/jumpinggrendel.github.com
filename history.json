@@ -144147,5 +144147,25 @@
     ],
     "shortest_word": "okay",
     "longest_word": "chokecherry"
+  },
+  "2026-12-21": {
+    "date": "2026-12-21",
+    "plate": "oqd",
+    "solutions": [
+      "conquered",
+      "torquemada",
+      "unconquered",
+      "conquistador",
+      "conquistadors"
+    ],
+    "common_solutions": [
+      "conquered",
+      "torquemada",
+      "unconquered",
+      "conquistador",
+      "conquistadors"
+    ],
+    "shortest_word": "conquered",
+    "longest_word": "conquistadors"
   }
 }
